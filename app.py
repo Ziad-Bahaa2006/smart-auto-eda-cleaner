@@ -259,7 +259,10 @@ with tab_eda:
         if view == "Single column":
             col = st.selectbox("Numeric column", kinds["numeric"])
             fig = analyzer.histogram_with_box(df, col)
-            st.plotly_chart(fig, width="stretch") if fig else st.info("Column is empty.")
+            if fig:
+                st.plotly_chart(fig, width="stretch")
+            else:
+                st.info("Column is empty.")
         else:
             cols = st.columns(2)
             for i, c in enumerate(kinds["numeric"]):
