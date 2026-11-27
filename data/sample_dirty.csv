@@ -1,0 +1,501 @@
+﻿order_id,order_date,customer_name,city,category,payment_method,order_status,quantity,unit_price,discount_pct,revenue
+ORD-1361,21/10/2025,أحمد علي,القاهرة,Books,Cash on Delivery,Delivered,2.0,210.11,15%,$357.19
+ORD-1073,2025-02-12,ليلى محمود, dubai , beauty ,Credit Card,Shipped,,223.15,10, 803 
+ORD-1374,20/10/2025,Omar Khaled,GIZA,HOME & KITCHEN,Wallet,Delivered,4.0,204.89,15,$696.63
+ORD-1155,07/08/2025,سارة إبراهيم,,Beauty,Wallet,Delivered,3.0,124.57,5,355.02 EGP
+ORD-1104,20/09/2025,Mona Adel,Dubai ,Electronics,,Delivered,7.0,66.3,0%,$464.10
+ORD-1394,2025-08-26,سارة إبراهيم,الإسكندرية,Beauty,Bank Transfer,Returned,3.0,217.25,5,619.16 EGP
+ORD-1377,04/09/2025,John Smith, dubai ,Books,Wallet,Returned,4.0,98.7,5,375.06 EGP
+ORD-1124,2025-10-10,Mona Adel, alexandria ,Sports,Cash on Delivery,Delivered,1.0,190.82,0,190.82 EGP
+ORD-1068,2025-01-26,أحمد علي,,FASHION,Credit Card,Delivered,3.0,446.16,0%,"$1,338.48"
+ORD-1450,13/11/2025,Omar Khaled,Giza, fashion ,Wallet,Delivered,1.0,316.85,0,$316.85
+ORD-1009,2025-02-01,John Smith,القاهرة,Fashion,Bank Transfer,Delivered,3.0,304.92,5,$869.02
+ORD-1194,13/11/2025,Omar Khaled,Riyadh,Books,Credit Card,Delivered,500.0,7697.6,10%,1212.37
+ORD-1406,24/05/2025,أحمد علي,, electronics ,Wallet,Delivered,,208.93,5%,"1,389.38 EGP"
+ORD-1084,2025-07-27,John Smith, riyadh ,BOOKS,Cash on Delivery,Delivered,5.0,199.72,15,$848.81
+ORD-1371,2025-08-07,,Alexandria,Books,Wallet,Returned,7.0,264.01,15%, 1571 
+ORD-1388,22/10/2025,سارة إبراهيم,Cairo, fashion ,Credit Card,Delivered,4.0,178.04,5%,676.55
+ORD-1082,23/02/2025,سارة إبراهيم,Riyadh ,,Wallet,Delivered,4.0,186.34,10,670.82 EGP
+ORD-1030,2025-05-29,أحمد علي,Riyadh,Electronics,Wallet,Delivered,1.0,96.83,0,$96.83
+ORD-1316,2025-08-29,Omar Khaled, dubai ,Sports,Credit Card,Delivered,6.0,213.67,15, 1090 
+ORD-1408,2025-11-05,سارة إبراهيم,Dubai,SPORTS,Cash on Delivery,Delivered,1.0,447.14,20%,357.71 EGP
+ORD-1286,2025-02-23,سارة إبراهيم,Giza,,Bank Transfer,Delivered,4.0,128.41,0,$513.64
+ORD-1468,01/03/2025,سارة إبراهيم, riyadh ,Fashion,Wallet,Delivered,,127.43,20%,509.72
+ORD-1280,2025-04-02,أحمد علي,Giza,Fashion ,Credit Card,Cancelled,7.0,301.27,15%,1792.56
+ORD-1356,2025-02-20,ليلى محمود,Cairo,Beauty,Credit Card,Delivered,3.0,207.41,10,$560.01
+ORD-1076,2025-04-19,محمد حسن,,Sports,Cash on Delivery,Delivered,2.0,125.18,0,$250.36
+ORD-1461,2025-02-16,ليلى محمود, riyadh ,Sports ,Credit Card,Shipped,,124.91,15%,530.87 EGP
+ORD-1248,2025-09-17,محمد حسن, الإسكندرية , sports ,Bank Transfer,Returned,6.0,365.34,20,"$1,753.63"
+ORD-1211,25/08/2025,Mona Adel,Cairo ,Fashion,,Delivered,2.0,174.86,5%, 332 
+ORD-1101,07/03/2025,أحمد علي,Alexandria,Sports,Credit Card,Delivered,3.0,204.0,5,$581.40
+ORD-1334,2025-06-01,سارة إبراهيم,الإسكندرية,Electronics,Credit Card,Shipped,5.0,286.2,10%, 1288 
+ORD-1375,01/02/2025,محمد حسن,القاهرة,Fashion,,Delivered,1.0,,20%,291.39
+ORD-1336,14/11/2025,سارة إبراهيم,Cairo,Electronics ,Credit Card,Shipped,3.0,128.73,5,$366.88
+ORD-1440,2025-11-18,سارة إبراهيم,ALEXANDRIA,,Cash on Delivery,Delivered,3.0,186.21,10%,502.77
+ORD-1173,27/08/2025,Omar Khaled, الإسكندرية , books ,Wallet,Delivered,6.0,315.17,10,1701.92
+ORD-1002,05/08/2025,ليلى محمود,الإسكندرية,Electronics ,Bank Transfer,Delivered,7.0,144.67,10%,911.42
+ORD-1333,01/10/2025,سارة إبراهيم,Cairo,ELECTRONICS,Credit Card,Delivered,4.0,156.37,5,594.21 EGP
+ORD-1409,05/01/2025,,القاهرة, fashion ,Bank Transfer,Delivered,3.0,111.08,5,316.58 EGP
+ORD-1070,2025-09-20,سارة إبراهيم,Dubai,Home & Kitchen ,Wallet,Delivered,4.0,285.15,5%,1083.57
+ORD-1209,14/09/2025,,Dubai ,Fashion,Credit Card,Delivered,3.0,206.34,10%,$557.12
+ORD-1063,2025-11-16,أحمد علي,الإسكندرية,Sports,,Shipped,1.0,145.31,0%,145.31 EGP
+ORD-1384,11/01/2025,أحمد علي,GIZA,Fashion,,Delivered,7.0,174.38,15%, 1038 
+ORD-1093,2025-05-08,John Smith,القاهرة,,Wallet,Delivered,,150.75,15%,$512.55
+ORD-1077,2025-03-16,محمد حسن,Riyadh,Electronics,Cash on Delivery,Delivered,2.0,93.05,20%, 149 
+ORD-1185,2025-05-28,Omar Khaled,Dubai, electronics ,Cash on Delivery,Delivered,6.0,183.31,0%,"$1,099.86"
+ORD-1033,2025-07-03,ليلى محمود,القاهرة,Books,Credit Card,Delivered,2.0,270.27,10%,$486.49
+ORD-1077,2025-03-16,محمد حسن,Riyadh,Electronics,Cash on Delivery,Delivered,2.0,93.05,20%, 149 
+ORD-1000,2025-01-30,محمد حسن,القاهرة,HOME & KITCHEN,Credit Card,Shipped,6.0,296.6,20%,"$1,423.68"
+ORD-1011,2025-11-18,سارة إبراهيم,الإسكندرية ,ELECTRONICS,Wallet,Delivered,3.0,345.24,0%,"1,035.72 EGP"
+ORD-1415,2025-08-12,سارة إبراهيم,Giza,Sports,Credit Card,Delivered,3.0,310.44,5%,$884.75
+ORD-1022,2025-03-02,John Smith,Riyadh ,Fashion ,Bank Transfer,Delivered,7.0,107.5,5%,$714.88
+ORD-1072,2025-06-02,سارة إبراهيم,RIYADH,Electronics,Cash on Delivery,Returned,,,0%,"2,324.46 EGP"
+ORD-1182,14/06/2025,أحمد علي, الإسكندرية ,,Wallet,Delivered,5.0,,10%,"$1,170.23"
+ORD-1131,02/07/2025,سارة إبراهيم,,Books,Wallet,Delivered,7.0,311.01,20,"$1,741.66"
+ORD-1410,27/02/2025,محمد حسن,Alexandria,FASHION,Wallet,Delivered,1.0,152.46,10,$137.21
+ORD-1193,30/04/2025,ليلى محمود,,Sports,Credit Card,Cancelled,1.0,404.23,5%,$384.02
+ORD-1055,2025-01-15,Omar Khaled, cairo ,,Cash on Delivery,Cancelled,2.0,373.31,20%,597.30
+ORD-1148,29/09/2025,,Alexandria,Beauty,Bank Transfer,Delivered,,59.53,10%,321.46
+ORD-1018,05/10/2025,Omar Khaled, الإسكندرية , electronics ,Wallet,Delivered,4.0,601.4,5%,"$2,285.32"
+ORD-1204,31/05/2025,أحمد علي,ALEXANDRIA,Beauty,Bank Transfer,Shipped,1.0,326.74,10%,$294.07
+ORD-1078,2025-07-06,محمد حسن, alexandria ,Home & Kitchen,Wallet,Delivered,3.0,257.1,0%, 771 
+ORD-1430,2025-01-28,ليلى محمود, الإسكندرية ,ELECTRONICS,Credit Card,Delivered,6.0,135.25,15%,689.78 EGP
+ORD-1262,09/04/2025,أحمد علي, cairo ,Fashion,Credit Card,Shipped,3.0,265.03,0,$795.09
+ORD-1323,2025-10-30,محمد حسن,Dubai,HOME & KITCHEN,Cash on Delivery,Shipped,6.0,228.52,5,1302.56
+ORD-1117,16/02/2025,محمد حسن,Riyadh,Books ,Wallet,Delivered,1.0,242.95,15%,$206.51
+ORD-1079,10/08/2025,سارة إبراهيم,Cairo,Fashion,Credit Card,Delivered,5.0,439.54,15, 1868 
+ORD-1039,28/07/2025,John Smith,,Sports,Wallet,Cancelled,6.0,244.22,0,"$1,465.32"
+ORD-1451,02/11/2025,Mona Adel,Cairo, home & kitchen ,Cash on Delivery,Delivered,2.0,462.09,20,739.34
+ORD-1046,28/05/2025,سارة إبراهيم,القاهرة,Electronics,Cash on Delivery,Returned,5.0,440.8,0%, 2204 
+ORD-1238,2025-04-12,سارة إبراهيم,Riyadh,,Credit Card,Delivered,4.0,,5,$796.82
+ORD-1391,01/03/2025,Omar Khaled, الإسكندرية , books ,Cash on Delivery,Delivered,,261.22,20%,417.95 EGP
+ORD-1352,09/04/2025,Mona Adel,CAIRO, beauty ,Credit Card,Delivered,2.0,147.69,15, 251 
+ORD-1341,2025-04-07,Mona Adel,RIYADH,Beauty,Wallet,Cancelled,4.0,188.79,5%,717.40 EGP
+ORD-1277,2025-09-16,John Smith,, home & kitchen ,Cash on Delivery,Delivered,5.0,211.82,0, 1059 
+ORD-1290,24/09/2025,Mona Adel,Alexandria, electronics ,Wallet,Delivered,7.0,165.76,0,"1,160.32 EGP"
+ORD-1317,2025-08-28,أحمد علي, dubai ,Sports ,Cash on Delivery,Delivered,4.0,246.47,5%,936.59 EGP
+ORD-1304,29/06/2025,أحمد علي,,Books ,Wallet,Delivered,1.0,121.47,0%,$121.47
+ORD-1268,2025-07-22,ليلى محمود,القاهرة,FASHION,Credit Card,Delivered,3.0,240.59,10%, 650 
+ORD-1069,04/06/2025,Mona Adel,Alexandria,Fashion,Bank Transfer,Delivered,3.0,280.7,20,673.68
+ORD-1455,2025-07-03,سارة إبراهيم, الإسكندرية ,Electronics,,Delivered,3.0,240.26,20,$576.62
+ORD-1465,15/11/2025,محمد حسن,Alexandria,Beauty,Cash on Delivery,Shipped,2.0,159.69,15%, 271 
+ORD-1154,24/05/2025,John Smith,,Fashion,Cash on Delivery,Delivered,5.0,301.67,10%,"$1,357.52"
+ORD-1082,23/02/2025,سارة إبراهيم,Riyadh ,,Wallet,Delivered,4.0,186.34,10,670.82 EGP
+ORD-1009,2025-02-01,John Smith,القاهرة,Fashion,Bank Transfer,Delivered,3.0,304.92,5,$869.02
+ORD-1172,12/09/2025,ليلى محمود,Cairo,Fashion ,Cash on Delivery,Returned,6.0,217.0,15%,"1,106.70 EGP"
+ORD-1321,2025-02-05,,Alexandria,Sports,Credit Card,Delivered,7.0,93.39,5,621.04
+ORD-1090,24/05/2025,Omar Khaled,,Sports ,Credit Card,Delivered,7.0,308.37,15%,"$1,834.80"
+ORD-1180,2025-11-06,سارة إبراهيم,CAIRO, books ,Wallet,Delivered,7.0,62.98,0, 441 
+ORD-1414,06/01/2025,Mona Adel,Giza,SPORTS,Credit Card,Cancelled,4.0,171.2,5,$650.56
+ORD-1312,2025-02-09,ليلى محمود, riyadh ,Fashion ,Credit Card,Delivered,1.0,156.83,20,125.46
+ORD-1278,2025-01-22,ليلى محمود, riyadh ,Sports,Cash on Delivery,Delivered,2.0,101.46,5, 193 
+ORD-1381,2025-11-06,Omar Khaled,الإسكندرية, electronics ,Bank Transfer,Delivered,1.0,214.15,10%,$192.74
+ORD-1472,23/05/2025,محمد حسن,القاهرة,Beauty,Wallet,Returned,7.0,258.19,5%,"$1,716.96"
+ORD-1362,2025-03-15,,ALEXANDRIA,Home & Kitchen,Credit Card,Delivered,1.0,176.78,5,$167.94
+ORD-1324,18/11/2025,أحمد علي,DUBAI,Home & Kitchen,Bank Transfer,Delivered,6.0,114.5,15%,583.95 EGP
+ORD-1431,2025-09-01,,Riyadh,Books,Wallet,Delivered,3.0,400.84,10,"$1,082.27"
+ORD-1347,05/11/2025,John Smith,Alexandria,Electronics,Cash on Delivery,Shipped,3.0,235.39,5%,670.86 EGP
+ORD-1086,02/02/2025,John Smith,Dubai,Sports,Cash on Delivery,Delivered,2.0,251.38,10%,452.48
+ORD-1075,2025-06-06,ليلى محمود,GIZA,Home & Kitchen,Wallet,Delivered,4.0,,0%,$884.92
+ORD-1438,27/01/2025,أحمد علي,الإسكندرية,HOME & KITCHEN,Credit Card,Delivered,3.0,182.93,15%,466.47
+ORD-1015,2025-09-17,John Smith,Riyadh, fashion ,Credit Card,Delivered,6.0,,15%,1459.06
+ORD-1249,2025-01-14,سارة إبراهيم, cairo ,Fashion,Wallet,Delivered,6.0,233.24,20%,"1,119.55 EGP"
+ORD-1433,13/02/2025,محمد حسن,الإسكندرية,Fashion,,Returned,4.0,368.51,5%,1400.34
+ORD-1019,2025-05-29,سارة إبراهيم,RIYADH,Fashion,,Delivered,1.0,280.29,10,252.26
+ORD-1322,2025-07-22,سارة إبراهيم, riyadh ,Fashion,Bank Transfer,Delivered,3.0,205.69,10,$555.36
+ORD-1332,2025-04-13,محمد حسن, dubai , home & kitchen ,Cash on Delivery,Shipped,5.0,,10,470.30 EGP
+ORD-1056,30/06/2025,محمد حسن,القاهرة, electronics ,Credit Card,Shipped,1.0,254.13,10%, 229 
+ORD-1301,30/09/2025,سارة إبراهيم,,FASHION,Wallet,Delivered,7.0,211.0,20%, 1182 
+ORD-1229,28/02/2025,Mona Adel,,Home & Kitchen ,,Returned,2.0,446.45,0%,892.90
+ORD-1331,03/05/2025,Mona Adel,Riyadh, beauty ,Bank Transfer,Delivered,3.0,181.7,5,$517.84
+ORD-1132,30/01/2025,Mona Adel,Dubai,Sports,Wallet,Returned,6.0,106.73,0%,$640.38
+ORD-1137,2025-01-11,ليلى محمود,القاهرة,Fashion,Wallet,Delivered,2.0,540.86,20%,$865.38
+ORD-1423,11/07/2025,ليلى محمود,Cairo,Home & Kitchen,Credit Card,Delivered,4.0,196.17,15,$666.98
+ORD-1335,24/09/2025,Omar Khaled,Giza,Fashion,,Shipped,3.0,258.57,5,736.92 EGP
+ORD-1025,2025-08-01,Omar Khaled,Giza,Electronics,Cash on Delivery,Delivered,3.0,218.02,15%,555.95 EGP
+ORD-1464,2025-01-03,سارة إبراهيم,Riyadh,ELECTRONICS,Bank Transfer,Delivered,4.0,316.61,15,"$1,076.47"
+ORD-1281,10/06/2025,سارة إبراهيم, القاهرة ,Sports,Credit Card,Shipped,7.0,270.13,20,"$1,512.73"
+ORD-1247,2025-05-18,محمد حسن,الإسكندرية,HOME & KITCHEN,Cash on Delivery,Delivered,2.0,145.9,20%,233.44
+ORD-1237,2025-05-23,Mona Adel,Giza ,Electronics,Cash on Delivery,Cancelled,2.0,520.82,15%,$885.39
+ORD-1117,16/02/2025,محمد حسن,Riyadh,Books ,Wallet,Delivered,1.0,242.95,15%,$206.51
+ORD-1042,2025-08-20,محمد حسن, cairo ,Beauty,Credit Card,Shipped,3.0,311.16,10%,840.13
+ORD-1220,12/02/2025,أحمد علي,Cairo ,Sports ,Wallet,Delivered,3.0,352.96,0, 1059 
+ORD-1176,2025-08-25,سارة إبراهيم,الإسكندرية,Sports,Cash on Delivery,Returned,6.0,,5,"$1,571.49"
+ORD-1320,16/04/2025,سارة إبراهيم,القاهرة,,Cash on Delivery,Cancelled,7.0,249.15,10, 1570 
+ORD-1153,2025-04-07,أحمد علي,الإسكندرية,Electronics,Credit Card,Cancelled,1.0,170.18,5%,161.67
+ORD-1231,10/10/2025,,الإسكندرية,Home & Kitchen,,Delivered,6.0,211.62,15%,"$1,079.26"
+ORD-1227,11/07/2025,ليلى محمود,Giza,Beauty,Bank Transfer,Delivered,1.0,274.6,10%,247.14 EGP
+ORD-1417,2025-02-10,محمد حسن, الإسكندرية ,Sports,Wallet,Shipped,6.0,238.19,0,"$1,429.14"
+ORD-1203,2025-08-19,Omar Khaled,القاهرة,Home & Kitchen,Credit Card,Shipped,3.0,93.29,0%,$279.87
+ORD-1126,27/01/2025,Mona Adel,القاهرة ,Sports,Credit Card,Shipped,6.0,134.12,15%,684.01
+ORD-1329,2025-07-03,John Smith, القاهرة ,Electronics ,Wallet,Delivered,5.0,91.38,15%,388.36 EGP
+ORD-1031,2025-03-16,Omar Khaled,Cairo ,HOME & KITCHEN,Credit Card,Delivered,7.0,325.8,0%,2280.60
+ORD-1113,2025-06-01,John Smith,,,Cash on Delivery,Delivered,5.0,188.74,10,$849.33
+ORD-1470,2025-09-01,,ALEXANDRIA, books ,Credit Card,Delivered,6.0,248.56,10,"$1,342.22"
+ORD-1271,2025-01-08,ليلى محمود, giza ,Books,Bank Transfer,Delivered,4.0,287.16,10,"1,033.78 EGP"
+ORD-1140,2025-11-21,سارة إبراهيم, القاهرة ,Books,Cash on Delivery,Shipped,4.0,178.73,10%,643.43
+ORD-1057,20/02/2025,أحمد علي, الإسكندرية ,Electronics,Cash on Delivery,Returned,3.0,290.58,0%,$871.74
+ORD-1192,20/07/2025,John Smith,,Fashion,Bank Transfer,Delivered,4.0,50.35,5,$191.33
+ORD-1024,2025-09-15,John Smith,Riyadh,Fashion,Cash on Delivery,Delivered,1.0,234.0,15,$198.90
+ORD-1017,12/02/2025,محمد حسن,الإسكندرية,Home & Kitchen,Wallet,Shipped,7.0,428.02,0%,2996.14
+ORD-1265,11/07/2025,أحمد علي,الإسكندرية,SPORTS,Cash on Delivery,Delivered,6.0,293.94,10,1587.28
+ORD-1066,26/10/2025,سارة إبراهيم,الإسكندرية,Electronics,Cash on Delivery,Delivered,4.0,207.38,15%,705.09
+ORD-1208,28/03/2025,Omar Khaled,الإسكندرية,Electronics,Wallet,Returned,7.0,314.57,5%,2091.89
+ORD-1354,2025-11-16,John Smith,الإسكندرية,Sports,Wallet,Delivered,5.0,379.61,10%,"1,708.24 EGP"
+ORD-1094,24/10/2025,سارة إبراهيم,DUBAI,Books,Bank Transfer,Delivered,4.0,341.34,0,"1,365.36 EGP"
+ORD-1253,19/04/2025,Mona Adel,Alexandria, beauty ,Credit Card,Returned,7.0,353.71,10,2228.37
+ORD-1266,28/05/2025,ليلى محمود,Dubai,Beauty,Cash on Delivery,Cancelled,7.0,187.64,0%, 1313 
+ORD-1023,02/11/2025,سارة إبراهيم,الإسكندرية, beauty ,Cash on Delivery,Delivered,,155.27,15,791.88
+ORD-1222,21/08/2025,أحمد علي,CAIRO,Books ,Cash on Delivery,Delivered,5.0,276.21,15%,1173.89
+ORD-1261,26/02/2025,أحمد علي,Riyadh,Beauty,Wallet,Delivered,3.0,440.15,20%,"$1,056.36"
+ORD-1426,2025-10-13,Mona Adel,Riyadh ,Books,Cash on Delivery,Returned,2.0,265.91,5,$505.23
+ORD-1005,11/10/2025,سارة إبراهيم,Alexandria,Sports,,Delivered,4.0,281.05,10,"$1,011.78"
+ORD-1116,2025-01-13,,,Beauty,Credit Card,Delivered,2.0,171.59,10%,308.86
+ORD-1045,2025-11-17,Mona Adel,الإسكندرية,Electronics,Wallet,Delivered,7.0,276.46,10%,1741.70
+ORD-1016,2025-06-19,أحمد علي,Dubai ,Sports ,,Delivered,4.0,121.65,5,462.27
+ORD-1462,2025-09-05,ليلى محمود,Dubai,Sports ,Cash on Delivery,Delivered,3.0,315.07,0%,945.21
+ORD-1357,2025-10-22,سارة إبراهيم,GIZA,Home & Kitchen,Credit Card,Delivered,,293.0,0%, 293 
+ORD-1003,25/05/2025,ليلى محمود,Giza,Electronics,Wallet,Cancelled,2.0,170.66,5, 324 
+ORD-1218,28/05/2025,,Giza, fashion ,Cash on Delivery,Delivered,5.0,176.73,5%,$839.47
+ORD-1405,2025-06-15,سارة إبراهيم,Cairo,,Cash on Delivery,Cancelled,,352.7,5%,1005.19
+ORD-1060,01/11/2025,محمد حسن,Dubai, home & kitchen ,Cash on Delivery,Delivered,,317.37,10%,"1,999.43 EGP"
+ORD-1110,02/04/2025,سارة إبراهيم,CAIRO,FASHION,Wallet,Delivered,1.0,56.62,5%,53.79
+ORD-1318,2025-11-06,,DUBAI,Beauty,,Delivered,1.0,122.79,0%,$122.79
+ORD-1428,09/01/2025,John Smith,Alexandria,Beauty,,Delivered,,444.41,0,$888.82
+ORD-1029,2025-05-27,ليلى محمود,الإسكندرية,Books,Wallet,Delivered,5.0,285.03,15%,"1,211.38 EGP"
+ORD-1437,2025-11-03,أحمد علي,,FASHION,Wallet,Delivered,6.0,213.42,15,"$1,088.44"
+ORD-1471,2025-09-23,Mona Adel,ALEXANDRIA,Electronics,Cash on Delivery,Delivered,5.0,,20, 1270 
+ORD-1026,13/05/2025,ليلى محمود,Cairo,Beauty,Wallet,Shipped,1.0,308.75,10%,277.88
+ORD-1007,19/08/2025,سارة إبراهيم,Riyadh,FASHION,Cash on Delivery,Delivered,2.0,285.63,5,$542.70
+ORD-1453,09/01/2025,Omar Khaled,Dubai,Sports,Wallet,Shipped,6.0,236.66,0%,"$1,419.96"
+ORD-1108,05/06/2025,سارة إبراهيم,Dubai,Sports,,Delivered,2.0,234.3,20%,$374.88
+ORD-1037,2025-10-01,أحمد علي,Cairo, electronics ,Cash on Delivery,Delivered,1.0,418.27,5%,$397.36
+ORD-1157,2025-07-03,محمد حسن,الإسكندرية ,Sports,Credit Card,Delivered,4.0,,20, 483 
+ORD-1317,2025-08-28,أحمد علي, dubai ,Sports ,Cash on Delivery,Delivered,4.0,246.47,5%,936.59 EGP
+ORD-1118,23/03/2025,John Smith,Dubai,Home & Kitchen ,Bank Transfer,Delivered,4.0,446.33,0%,"1,785.32 EGP"
+ORD-1114,16/06/2025,Omar Khaled,Riyadh,FASHION,Bank Transfer,Returned,5.0,370.86,10, 1669 
+ORD-1175,02/06/2025,سارة إبراهيم,الإسكندرية,Books,Credit Card,Shipped,3.0,442.06,0,"$1,326.18"
+ORD-1373,04/05/2025,Omar Khaled,Cairo,Fashion,Cash on Delivery,Delivered,4.0,245.89,15%,836.03
+ORD-1181,20/02/2025,John Smith,الإسكندرية,Home & Kitchen,Cash on Delivery,Returned,2.0,334.69,0%, 669 
+ORD-1144,24/11/2025,Omar Khaled,GIZA,Electronics,Credit Card,Delivered,7.0,265.98,20%,1489.49
+ORD-1369,2025-09-12,أحمد علي,Alexandria,Electronics,Credit Card,Delivered,4.0,397.23,15%,"$1,350.58"
+ORD-1390,04/09/2025,Mona Adel,Giza,Electronics,Cash on Delivery,Delivered,1.0,529.05,0,529.05
+ORD-1195,29/01/2025,,Alexandria, sports ,Cash on Delivery,Cancelled,2.0,335.99,0%,671.98
+ORD-1404,2025-06-14,,Cairo,BOOKS,Bank Transfer,Delivered,7.0,102.44,5%, 681 
+ORD-1275,2025-06-09,John Smith, giza ,Fashion,Cash on Delivery,Delivered,2.0,386.22,10%,$695.20
+ORD-1454,2025-07-16,,Alexandria,Home & Kitchen,Bank Transfer,Delivered,1.0,281.16,20%,224.93 EGP
+ORD-1141,12/03/2025,ليلى محمود, giza , electronics ,Bank Transfer,Delivered,7.0,218.44,0%,"$1,529.08"
+ORD-1365,21/06/2025,Omar Khaled,Dubai,Home & Kitchen,Cash on Delivery,Delivered,5.0,277.72,20%,"1,110.88 EGP"
+ORD-1067,2025-05-03,محمد حسن,CAIRO,,,Delivered,1.0,647.46,20%,$517.97
+ORD-1210,2025-03-28,Mona Adel,الإسكندرية , books ,Wallet,Delivered,4.0,282.9,5%,"$1,075.02"
+ORD-1168,2025-04-21,محمد حسن, القاهرة ,Beauty,Cash on Delivery,Shipped,1.0,225.6,0,$225.60
+ORD-1294,2025-06-29,سارة إبراهيم,Giza,Fashion ,Credit Card,Shipped,4.0,,20%,$785.79
+ORD-1375,01/02/2025,محمد حسن,القاهرة,Fashion,,Delivered,1.0,,20%,291.39
+ORD-1400,26/11/2025,ليلى محمود,Riyadh ,Home & Kitchen,Wallet,Delivered,7.0,241.41,5%,1605.38
+ORD-1272,2025-02-19,سارة إبراهيم,Cairo,Beauty,,Delivered,2.0,234.66,0%, 469 
+ORD-1109,2025-08-21,سارة إبراهيم, القاهرة , beauty ,Cash on Delivery,Shipped,6.0,,0%, 1383 
+ORD-1248,2025-09-17,محمد حسن, الإسكندرية , sports ,Bank Transfer,Returned,6.0,365.34,20,"$1,753.63"
+ORD-1145,2025-10-09,سارة إبراهيم,Giza,Books ,Cash on Delivery,Delivered,1.0,178.46,5,$169.54
+ORD-1092,05/10/2025,Omar Khaled,Dubai,ELECTRONICS,Credit Card,Delivered,,320.73,15%,$272.62
+ORD-1152,30/10/2025,Omar Khaled,Giza,Beauty,Wallet,Delivered,6.0,295.85,0,1775.10
+ORD-1367,15/04/2025,أحمد علي, الإسكندرية ,Home & Kitchen,Bank Transfer,Returned,3.0,,20,"$1,521.53"
+ORD-1467,16/07/2025,,Alexandria,Sports,Wallet,Delivered,7.0,105.37,15%,626.95 EGP
+ORD-1083,2025-10-02,Omar Khaled,Giza ,ELECTRONICS,Wallet,Delivered,7.0,96.04,10,605.05
+ORD-1245,2025-01-28,Omar Khaled,,Fashion,Credit Card,Delivered,6.0,,15,3052.25
+ORD-1165,2025-09-26,Mona Adel,القاهرة,Electronics,Credit Card,Cancelled,6.0,454.33,20,"$2,180.78"
+ORD-1163,15/05/2025,محمد حسن,Cairo,Beauty,Wallet,Delivered,7.0,80.81,10%,$509.10
+ORD-1199,14/11/2025,John Smith, القاهرة ,ELECTRONICS,Wallet,Delivered,4.0,397.07,5%,"1,508.87 EGP"
+ORD-1228,30/06/2025,Omar Khaled,Alexandria,Home & Kitchen,Credit Card,Delivered,5.0,251.0,15%,"$1,066.75"
+ORD-1074,2025-08-15,محمد حسن,القاهرة,Fashion,Bank Transfer,Shipped,,286.53,15%,"$1,461.30"
+ORD-1073,2025-02-12,ليلى محمود, dubai , beauty ,Credit Card,Shipped,,223.15,10, 803 
+ORD-1358,31/01/2025,أحمد علي,القاهرة,Fashion,Cash on Delivery,Delivered,7.0,181.19,20%,1014.66
+ORD-1250,01/03/2025,محمد حسن, الإسكندرية ,BEAUTY,Bank Transfer,Delivered,7.0,,15%, 1231 
+ORD-1119,07/02/2025,ليلى محمود,Giza,Sports,Credit Card,Cancelled,2.0,104.01,5,$197.62
+ORD-1310,08/08/2025,Omar Khaled, alexandria ,,Wallet,Delivered,6.0,150.02,5%,$855.11
+ORD-1299,2025-01-08,سارة إبراهيم, cairo ,HOME & KITCHEN,Wallet,Shipped,4.0,209.06,10%,$752.62
+ORD-1255,2025-02-17,, riyadh , books ,Credit Card,Returned,7.0,139.6,10,$879.48
+ORD-1354,2025-11-16,John Smith,الإسكندرية,Sports,Wallet,Delivered,5.0,379.61,10%,"1,708.24 EGP"
+ORD-1399,13/04/2025,Mona Adel,Riyadh,Fashion,Wallet,Delivered,6.0,533.14,5,"$3,038.90"
+ORD-1225,2025-04-11,محمد حسن, giza ,Fashion,Cash on Delivery,Delivered,2.0,339.67,5%,$645.37
+ORD-1353,2025-05-24,أحمد علي,Cairo,SPORTS,Cash on Delivery,Delivered,3.0,228.05,0,$684.15
+ORD-1234,2025-06-12,ليلى محمود, alexandria ,Electronics,Credit Card,Delivered,2.0,140.66,5,$267.25
+ORD-1382,09/11/2025,ليلى محمود,Cairo,Books,,Delivered,,174.1,20%,$557.12
+ORD-1274,2025-05-18,محمد حسن,Riyadh,Home & Kitchen,Cash on Delivery,Returned,7.0,83.0,5, 552 
+ORD-1036,11/10/2025,محمد حسن,Cairo,SPORTS,Wallet,Delivered,3.0,447.48,15%,1141.07
+ORD-1196,2025-04-24,,Cairo,Books,Wallet,Returned,1.0,279.75,15%,237.79 EGP
+ORD-1139,2025-05-25,Omar Khaled, cairo ,Electronics,Credit Card,Shipped,4.0,129.44,0%,517.76
+ORD-1364,08/02/2025,, cairo ,Books,Wallet,Delivered,6.0,203.94,5,1162.46
+ORD-1244,27/07/2025,Mona Adel,الإسكندرية,Fashion,Cash on Delivery,Delivered,6.0,294.39,10%,1589.71
+ORD-1439,2025-05-12,,GIZA, home & kitchen ,Cash on Delivery,Delivered,6.0,284.85,20,1367.28
+ORD-1286,2025-02-23,سارة إبراهيم,Giza,,Bank Transfer,Delivered,4.0,128.41,0,$513.64
+ORD-1059,14/08/2025,Mona Adel,الإسكندرية,Sports,Credit Card,Cancelled,3.0,171.94,20,$412.66
+ORD-1111,2025-09-15,,Cairo,Books,Bank Transfer,Delivered,2.0,173.31,5%,329.29
+ORD-1089,02/10/2025,أحمد علي,, fashion ,Credit Card,Delivered,2.0,405.76,15,$689.79
+ORD-1436,07/07/2025,John Smith,الإسكندرية,,Cash on Delivery,Delivered,3.0,194.66,0%, 584 
+ORD-1006,29/01/2025,Omar Khaled,,Sports,,Delivered,2.0,238.81,15,405.98
+ORD-1360,07/10/2025,أحمد علي,Cairo,Electronics,Credit Card,Delivered,2.0,216.59,15, 368 
+ORD-1346,24/11/2025,John Smith, dubai ,Electronics ,Wallet,Delivered,3.0,153.71,5%,$438.07
+ORD-1338,08/03/2025,Omar Khaled,Riyadh,Electronics,Credit Card,Delivered,5.0,103.74,10,$466.83
+ORD-1158,16/06/2025,Mona Adel,Alexandria,Fashion,Bank Transfer,Delivered,3.0,302.28,15%, 771 
+ORD-1150,2025-10-10,John Smith,Alexandria,Fashion,Wallet,Delivered,3.0,414.08,15, 1056 
+ORD-1177,2025-02-23,Mona Adel,Alexandria, beauty ,Cash on Delivery,Delivered,6.0,232.69,0%,"1,396.14 EGP"
+ORD-1393,17/07/2025,أحمد علي,RIYADH,BOOKS,Wallet,Delivered,1.0,58.44,5%,$55.52
+ORD-1184,2025-06-13,ليلى محمود,الإسكندرية,,Cash on Delivery,Returned,,,10%,$305.04
+ORD-1449,05/04/2025,أحمد علي,Giza,BEAUTY,Credit Card,Delivered,3.0,312.67,5%,$891.11
+ORD-1010,2025-06-23,أحمد علي,Giza,Beauty,Cash on Delivery,Delivered,1.0,220.06,15,$187.05
+ORD-1380,2025-01-02,محمد حسن,Dubai ,Home & Kitchen,Cash on Delivery,Delivered,1.0,,0%,$173.77
+ORD-1103,03/01/2025,,القاهرة,Electronics,Bank Transfer,Delivered,,218.88,20%,$175.10
+ORD-1081,25/05/2025,,Dubai, fashion ,Credit Card,Delivered,7.0,237.19,15,1411.28
+ORD-1038,2025-04-02,ليلى محمود,Alexandria,Fashion,Wallet,Delivered,1.0,273.06,0%, 273 
+ORD-1314,2025-03-22,أحمد علي,, fashion ,Cash on Delivery,Delivered,2.0,165.41,5%,$314.28
+ORD-1167,25/02/2025,سارة إبراهيم,القاهرة,Electronics,Credit Card,Shipped,3.0,165.4,15%, 422 
+ORD-1469,04/11/2025,John Smith,Dubai,Home & Kitchen,Bank Transfer,Delivered,1.0,369.88,15, 314 
+ORD-1296,2025-10-08,أحمد علي,RIYADH,,Credit Card,Delivered,6.0,71.06,20%,$341.09
+ORD-1474,29/07/2025,Mona Adel,Alexandria,BOOKS,Credit Card,Delivered,3.0,119.33,15,$304.29
+ORD-1198,2025-04-22,John Smith,Dubai ,Sports,Wallet,Returned,1.0,276.09,5,$262.29
+ORD-1297,2025-05-25,محمد حسن,,HOME & KITCHEN,Bank Transfer,Delivered,5.0,255.06,5%,"$1,211.53"
+ORD-1416,16/11/2025,Omar Khaled,الإسكندرية,Electronics,Cash on Delivery,Delivered,1.0,606.91,5%,576.56
+ORD-1146,2025-01-12,ليلى محمود,Cairo,,Credit Card,Delivered,,157.78,5,$449.67
+ORD-1392,02/05/2025,ليلى محمود,الإسكندرية,Sports,Bank Transfer,Delivered,2.0,211.7,15%,359.89
+ORD-1147,19/03/2025,سارة إبراهيم,القاهرة,Electronics ,Wallet,Delivered,6.0,106.62,0%, 640 
+ORD-1447,2025-11-12,Omar Khaled,Dubai, fashion ,,Returned,5.0,201.37,20%,$805.48
+ORD-1287,2025-07-08,Mona Adel,Cairo,BEAUTY,Wallet,Delivered,,125.98,0, 882 
+ORD-1123,2025-06-05,Mona Adel,ALEXANDRIA,Books,Cash on Delivery,Delivered,4.0,508.72,5%,"$1,933.14"
+ORD-1368,08/01/2025,سارة إبراهيم, giza ,Electronics,Credit Card,Delivered,2.0,218.41,5%,414.98 EGP
+ORD-1096,2025-03-21,محمد حسن, dubai ,Electronics,Cash on Delivery,Delivered,5.0,203.52,10,$915.84
+ORD-1143,15/05/2025,,Alexandria ,Sports,Wallet,Delivered,7.0,,15%,854.60
+ORD-1239,27/07/2025,محمد حسن, القاهرة ,Electronics,Wallet,Delivered,4.0,104.52,15,355.37 EGP
+ORD-1442,2025-02-13,محمد حسن,الإسكندرية,Home & Kitchen,Cash on Delivery,Delivered,6.0,229.94,0,"$1,379.64"
+ORD-1097,14/08/2025,John Smith,Dubai,Sports,Credit Card,Returned,,,10,430.56 EGP
+ORD-1407,17/02/2025,سارة إبراهيم,Riyadh,Electronics,Credit Card,Delivered,5.0,243.04,0,1215.20
+ORD-1122,04/08/2025,John Smith, dubai ,Electronics ,Bank Transfer,Delivered,6.0,,15%, 740 
+ORD-1183,2025-08-18,ليلى محمود,الإسكندرية,ELECTRONICS,Bank Transfer,Delivered,2.0,227.34,5,431.95 EGP
+ORD-1202,13/06/2025,Mona Adel,القاهرة ,Fashion,Credit Card,Returned,5.0,360.92,15%,1533.91
+ORD-1246,2025-09-07,أحمد علي, alexandria ,Fashion ,Cash on Delivery,Shipped,4.0,409.0,5%,"$1,554.20"
+ORD-1305,16/02/2025,Omar Khaled,Riyadh ,Sports,Cash on Delivery,Delivered,6.0,137.16,5%,$781.81
+ORD-1298,04/04/2025,Omar Khaled,RIYADH,BOOKS,Credit Card,Cancelled,6.0,417.79,20,"$2,005.39"
+ORD-1351,2025-01-15,محمد حسن,الإسكندرية, home & kitchen ,Cash on Delivery,Delivered,3.0,378.52,5%,"$1,078.78"
+ORD-1386,23/01/2025,ليلى محمود,الإسكندرية,,Credit Card,Cancelled,5.0,631.14,10%,"$2,840.13"
+ORD-1395,2025-10-16,,Riyadh,BEAUTY,Cash on Delivery,Delivered,3.0,244.87,0%,$734.61
+ORD-1284,2025-05-26,John Smith, riyadh ,SPORTS,Credit Card,Returned,2.0,251.18,15%, 427 
+ORD-1125,2025-07-06,أحمد علي,,Home & Kitchen,Wallet,Delivered,2.0,75.53,20, 121 
+ORD-1302,04/01/2025,محمد حسن,الإسكندرية,,Cash on Delivery,Delivered,4.0,308.81,0,"$1,235.24"
+ORD-1223,2025-03-08,John Smith, dubai ,Sports,Bank Transfer,Cancelled,7.0,420.68,10%, 2650 
+ORD-1418,08/04/2025,ليلى محمود,القاهرة,Beauty,Cash on Delivery,Delivered,6.0,152.21,15%,$776.27
+ORD-1219,2025-10-25,ليلى محمود,الإسكندرية,ELECTRONICS,Cash on Delivery,Returned,500.0,8083.6,10,181.88
+ORD-1129,29/07/2025,,Giza,Beauty,,Delivered,4.0,,15%,$957.20
+ORD-1420,03/11/2025,أحمد علي,Riyadh,Fashion,Bank Transfer,Delivered,5.0,213.84,5%,"$1,015.74"
+ORD-1289,06/06/2025,ليلى محمود,Riyadh,Electronics,Bank Transfer,Returned,5.0,120.26,10%,541.17
+ORD-1444,2025-06-17,محمد حسن,Riyadh,Beauty,Wallet,Delivered,6.0,229.18,0%,"$1,375.08"
+ORD-1376,2025-09-01,John Smith,القاهرة,Books,Wallet,Delivered,4.0,156.69,10%,564.08
+ORD-1291,2025-03-30,ليلى محمود,DUBAI, electronics ,Wallet,Cancelled,5.0,270.17,20,"$1,080.68"
+ORD-1355,24/11/2025,Omar Khaled,Giza,Beauty ,Wallet,Delivered,1.0,361.92,10%, 326 
+ORD-1294,2025-06-29,سارة إبراهيم,Giza,Fashion ,Credit Card,Shipped,4.0,,20%,$785.79
+ORD-1396,2025-01-15,أحمد علي,Giza,,Bank Transfer,Delivered,6.0,174.7,20,$838.56
+ORD-1340,29/07/2025,أحمد علي,القاهرة,Books,Cash on Delivery,Delivered,,253.21,15,"$1,506.60"
+ORD-1112,03/07/2025,Mona Adel,Alexandria,Beauty,Cash on Delivery,Cancelled,1.0,319.19,15%,$271.31
+ORD-1179,15/06/2025,ليلى محمود,Alexandria,Books,Bank Transfer,Shipped,1.0,205.89,15,$175.01
+ORD-1307,2025-07-02,John Smith,الإسكندرية,BOOKS,Wallet,Delivered,5.0,341.3,20,"1,365.20 EGP"
+ORD-1432,2025-09-30,أحمد علي,القاهرة,Home & Kitchen,Bank Transfer,Delivered,5.0,93.1,20%,$372.40
+ORD-1126,27/01/2025,Mona Adel,القاهرة ,Sports,Credit Card,Shipped,6.0,134.12,15%,684.01
+ORD-1078,2025-07-06,محمد حسن, alexandria ,Home & Kitchen,Wallet,Delivered,3.0,257.1,0%, 771 
+ORD-1422,2025-09-10,Omar Khaled,القاهرة,Books,Cash on Delivery,Delivered,4.0,736.41,5%, 2798 
+ORD-1233,2025-09-08,محمد حسن,الإسكندرية,Electronics ,Bank Transfer,Delivered,6.0,127.29,20%, 611 
+ORD-1311,2025-08-10,أحمد علي,Alexandria,BOOKS,Credit Card,Shipped,,-278.64,10,1003.10
+ORD-1164,18/05/2025,سارة إبراهيم, القاهرة , beauty ,Bank Transfer,Delivered,1.0,95.07,20%,$76.06
+ORD-1136,2025-07-18,Omar Khaled,Riyadh,Sports,Wallet,Returned,2.0,327.93,15%,$557.48
+ORD-1197,2025-02-08,أحمد علي,DUBAI,Beauty,Credit Card,Delivered,7.0,515.59,15,"$3,067.76"
+ORD-1258,2025-02-27,Mona Adel,Dubai,ELECTRONICS,Bank Transfer,Delivered,6.0,35.18,15,179.42
+ORD-1232,2025-01-07,, riyadh ,Fashion,Wallet,Delivered,7.0,241.0,20%,"$1,349.60"
+ORD-1115,07/07/2025,سارة إبراهيم,الإسكندرية,SPORTS,Credit Card,Shipped,,360.17,20%,1152.54
+ORD-1120,2025-05-26,,Cairo,Home & Kitchen ,Bank Transfer,Returned,5.0,190.85,20%,763.40 EGP
+ORD-1349,2025-02-24,أحمد علي,القاهرة,Home & Kitchen,Bank Transfer,Delivered,6.0,387.38,20,1859.42
+ORD-1224,27/08/2025,Mona Adel,Alexandria ,HOME & KITCHEN,Credit Card,Delivered,6.0,359.69,15%, 1834 
+ORD-1402,16/04/2025,Omar Khaled,القاهرة,FASHION,Cash on Delivery,Delivered,7.0,234.34,20,"1,312.30 EGP"
+ORD-1397,2025-03-06,ليلى محمود, القاهرة , beauty ,Cash on Delivery,Delivered,3.0,109.27,0%,327.81
+ORD-1127,2025-09-10,أحمد علي,الإسكندرية,Electronics ,Bank Transfer,Delivered,4.0,92.61,5%,$351.92
+ORD-1285,06/11/2025,,الإسكندرية,Fashion,Wallet,Delivered,3.0,227.4,10%, 614 
+ORD-1411,2025-03-17,, القاهرة , electronics ,Credit Card,Delivered,7.0,268.06,5,1782.60
+ORD-1107,08/08/2025,ليلى محمود,,Electronics,Wallet,Cancelled,7.0,413.72,5%,"$2,751.24"
+ORD-1370,21/04/2025,ليلى محمود,ALEXANDRIA,Electronics ,Bank Transfer,Delivered,2.0,256.75,0,$513.50
+ORD-1325,17/03/2025,محمد حسن,Giza,BEAUTY,Bank Transfer,Delivered,7.0,,15%,"$2,205.25"
+ORD-1133,2025-07-04,Mona Adel, giza ,Fashion,Bank Transfer,Delivered,7.0,274.7,5,"$1,826.76"
+ORD-1452,2025-06-14,سارة إبراهيم,Giza,,Cash on Delivery,Delivered,7.0,,10%,1291.44
+ORD-1044,2025-01-23,سارة إبراهيم,الإسكندرية, beauty ,Cash on Delivery,Delivered,1.0,,0%,189.68 EGP
+ORD-1460,27/08/2025,محمد حسن,, home & kitchen ,Bank Transfer,Delivered,2.0,69.11,5%,$131.31
+ORD-1065,18/04/2025,John Smith,Alexandria,,Credit Card,Shipped,2.0,284.19,15%,$483.12
+ORD-1283,2025-06-11,John Smith,Cairo,Electronics,Credit Card,Delivered,2.0,106.95,5%,203.20
+ORD-1085,20/08/2025,John Smith,القاهرة, electronics ,Credit Card,Delivered,3.0,230.98,10%,623.65 EGP
+ORD-1242,2025-02-01,John Smith,Dubai,Home & Kitchen,Bank Transfer,Delivered,5.0,319.85,15%,1359.36
+ORD-1186,24/02/2025,سارة إبراهيم,Riyadh,FASHION,Credit Card,Delivered,2.0,64.84,5%,123.20
+ORD-1383,2025-03-21,John Smith,القاهرة,,Cash on Delivery,Delivered,1.0,212.64,10,191.38
+ORD-1159,2025-09-16,سارة إبراهيم,,Beauty,Cash on Delivery,Delivered,5.0,,10%,2073.60
+ORD-1012,31/08/2025,John Smith,Giza,BOOKS,Cash on Delivery,Delivered,5.0,348.36,0%,"$1,741.80"
+ORD-1035,22/01/2025,Omar Khaled,القاهرة,,Bank Transfer,Delivered,6.0,179.06,15%,$913.21
+ORD-1028,2025-06-29,Mona Adel,Alexandria,Sports,Wallet,Delivered,2.0,185.95,5%,353.30 EGP
+ORD-1170,2025-02-05,Mona Adel, القاهرة ,Beauty ,Bank Transfer,Delivered,2.0,241.38,5,458.62
+ORD-1142,02/04/2025,John Smith,Riyadh,Books,Credit Card,Delivered,5.0,161.27,15%,685.40
+ORD-1398,03/04/2025,أحمد علي, dubai ,Home & Kitchen,Wallet,Cancelled,7.0,105.32,15%,626.65 EGP
+ORD-1342,2025-07-25,محمد حسن, القاهرة ,Electronics ,Cash on Delivery,Delivered,4.0,202.26,0%,809.04 EGP
+ORD-1221,31/05/2025,أحمد علي,Alexandria,SPORTS,Cash on Delivery,Cancelled,3.0,344.64,0%, 1034 
+ORD-1095,06/04/2025,ليلى محمود,Giza,ELECTRONICS,Wallet,Delivered,,200.24,20%,"$1,121.34"
+ORD-1051,2025-03-06,أحمد علي,القاهرة ,Fashion,Bank Transfer,Delivered,4.0,268.35,20, 859 
+ORD-1240,16/02/2025,Mona Adel, giza , electronics ,,Delivered,3.0,194.84,20,$467.62
+ORD-1090,24/05/2025,Omar Khaled,,Sports ,Credit Card,Delivered,7.0,308.37,15%,"$1,834.80"
+ORD-1378,06/05/2025,Omar Khaled,الإسكندرية,Electronics,Cash on Delivery,Cancelled,2.0,173.81,10%,312.86
+ORD-1178,2025-10-25,محمد حسن,Giza , beauty ,Wallet,Delivered,3.0,473.56,0, 1421 
+ORD-1041,08/09/2025,محمد حسن,القاهرة,Sports,Wallet,Shipped,5.0,156.4,5%,742.90
+ORD-1011,2025-11-18,سارة إبراهيم,الإسكندرية ,ELECTRONICS,Wallet,Delivered,3.0,345.24,0%,"1,035.72 EGP"
+ORD-1421,2025-08-18,محمد حسن,Giza ,Books,Wallet,Shipped,3.0,341.63,5,$973.65
+ORD-1206,2025-09-10,أحمد علي,CAIRO,,Wallet,Delivered,,262.51,10%, 1654 
+ORD-1282,10/08/2025,Omar Khaled, alexandria , electronics ,Cash on Delivery,Returned,7.0,149.49,20%,837.14 EGP
+ORD-1254,06/08/2025,Mona Adel,Dubai,SPORTS,Credit Card,Delivered,,327.25,20%,"$1,047.20"
+ORD-1412,2025-04-03,سارة إبراهيم,Dubai,Books,Wallet,Delivered,3.0,349.35,20,$838.44
+ORD-1004,2025-05-23,ليلى محمود,القاهرة,Sports,Wallet,Delivered,6.0,524.84,20%,"$2,519.23"
+ORD-1256,12/08/2025,محمد حسن,Dubai,SPORTS,Wallet,Delivered,1.0,,10,$81.47
+ORD-1448,2025-06-21,أحمد علي,Riyadh,BOOKS,Wallet,Delivered,7.0,330.74,15,1967.90
+ORD-1100,2025-10-02,ليلى محمود, dubai , electronics ,Bank Transfer,Delivered,1.0,230.36,10,$207.32
+ORD-1226,24/09/2025,محمد حسن,القاهرة , fashion ,,Delivered,1.0,92.31,20%,73.85 EGP
+ORD-1429,25/08/2025,Mona Adel,Giza ,Fashion,Wallet,Delivered,1.0,241.15,10,217.04 EGP
+ORD-1213,29/05/2025,Mona Adel,القاهرة,Sports,Wallet,Delivered,2.0,156.14,20%, 250 
+ORD-1171,30/01/2025,,Dubai,Sports,Cash on Delivery,Delivered,5.0,182.52,20%,$730.08
+ORD-1098,2025-07-30,Omar Khaled,القاهرة,Electronics,Credit Card,Delivered,2.0,191.05,15,$324.79
+ORD-1292,11/11/2025,Omar Khaled,Giza,Electronics,Credit Card,Delivered,,292.42,15%,745.67 EGP
+ORD-1215,2025-03-31,Omar Khaled,,Sports,Credit Card,Delivered,6.0,301.13,5, 1716 
+ORD-1061,03/09/2025,,Riyadh,BEAUTY,Wallet,Delivered,2.0,361.93,20%,579.09
+ORD-1047,2025-10-22,محمد حسن,, sports ,Wallet,Shipped,4.0,89.37,0%,357.48
+ORD-1032,2025-01-31,John Smith,Cairo ,Fashion,,Delivered,4.0,310.89,20,$994.85
+ORD-1267,25/04/2025,أحمد علي, alexandria ,Books,Wallet,Delivered,5.0,217.14,20,868.56 EGP
+ORD-1327,13/01/2025,Mona Adel,RIYADH,Fashion,Wallet,Delivered,5.0,212.88,0,"$1,064.40"
+ORD-1200,01/05/2025,أحمد علي,الإسكندرية,,Bank Transfer,Delivered,7.0,171.66,5%,"$1,141.54"
+ORD-1446,14/04/2025,سارة إبراهيم,GIZA,SPORTS,Bank Transfer,Delivered,2.0,355.49,15%,604.33 EGP
+ORD-1027,2025-09-29,محمد حسن, giza ,SPORTS,Bank Transfer,Returned,1.0,130.72,20%,$104.58
+ORD-1424,2025-05-18,محمد حسن,Alexandria , electronics ,Bank Transfer,Delivered,2.0,238.38,10%,$429.08
+ORD-1230,2025-06-02,John Smith,Alexandria,Fashion,Credit Card,Delivered,2.0,37.65,0,75.30 EGP
+ORD-1260,2025-09-19,,Dubai ,Books,Bank Transfer,Delivered,,274.08,0, 1096 
+ORD-1288,28/06/2025,Mona Adel,الإسكندرية , fashion ,Credit Card,Delivered,6.0,122.55,10%,661.77
+ORD-1162,2025-05-16,Mona Adel,,Fashion,Wallet,Delivered,1.0,237.9,0%,$237.90
+ORD-1425,2025-03-07,Mona Adel,Cairo ,Books,Bank Transfer,Delivered,1.0,489.99,20%,$391.99
+ORD-1138,25/04/2025,,الإسكندرية, electronics ,,Delivered,7.0,139.8,10%,$880.74
+ORD-1062,01/05/2025,أحمد علي,Giza ,ELECTRONICS,Wallet,Delivered,1.0,241.92,10%,217.73
+ORD-1135,2025-04-11,أحمد علي,القاهرة ,HOME & KITCHEN,Bank Transfer,Delivered,3.0,367.24,15,$936.46
+ORD-1128,09/07/2025,أحمد علي,القاهرة,Electronics,Wallet,Returned,5.0,247.52,10,1113.84
+ORD-1422,2025-09-10,Omar Khaled,القاهرة,Books,Cash on Delivery,Delivered,4.0,736.41,5%, 2798 
+ORD-1008,08/03/2025,,Riyadh,BOOKS,Wallet,Delivered,4.0,478.74,15,1627.72
+ORD-1326,20/03/2025,أحمد علي,GIZA, electronics ,Bank Transfer,Shipped,7.0,272.16,10%,"$1,714.61"
+ORD-1463,2025-05-19,,Dubai,Sports ,Cash on Delivery,Delivered,1.0,257.66,0%,$257.66
+ORD-1064,16/05/2025,John Smith,Dubai,Electronics,Credit Card,Cancelled,4.0,298.41,20,954.91 EGP
+ORD-1300,2025-05-01,محمد حسن,Dubai,ELECTRONICS,Credit Card,Delivered,,,15%,1931.32
+ORD-1014,2025-08-25,سارة إبراهيم,الإسكندرية,Sports,Cash on Delivery,Delivered,7.0,191.61,10%,"$1,207.14"
+ORD-1156,2025-02-11,John Smith,Riyadh,HOME & KITCHEN,Wallet,Delivered,2.0,240.09,0, 480 
+ORD-1040,24/02/2025,John Smith,القاهرة, beauty ,Wallet,Delivered,1.0,338.86,20%,271.09 EGP
+ORD-1379,2025-03-28,سارة إبراهيم,القاهرة,Sports,Bank Transfer,Delivered,1.0,164.4,0%, 164 
+ORD-1468,01/03/2025,سارة إبراهيم, riyadh ,Fashion,Wallet,Delivered,,127.43,20%,509.72
+ORD-1403,17/11/2025,محمد حسن,Riyadh ,SPORTS,Wallet,Cancelled,5.0,226.48,0%,1132.40
+ORD-1216,2025-01-27,Mona Adel,Riyadh,FASHION,Cash on Delivery,Delivered,1.0,273.05,20, 218 
+ORD-1279,28/01/2025,John Smith,Riyadh,Electronics,Wallet,Shipped,7.0,489.95,0,"3,429.65 EGP"
+ORD-1434,24/05/2025,John Smith,الإسكندرية, sports ,Cash on Delivery,Shipped,6.0,229.09,0%,"1,374.54 EGP"
+ORD-1430,2025-01-28,ليلى محمود, الإسكندرية ,ELECTRONICS,Credit Card,Delivered,6.0,135.25,15%,689.78 EGP
+ORD-1337,15/04/2025,أحمد علي,Dubai, electronics ,Wallet,Delivered,1.0,387.48,15,329.36 EGP
+ORD-1236,2025-08-07,Mona Adel,ALEXANDRIA,HOME & KITCHEN,Bank Transfer,Shipped,5.0,287.49,20%, 1150 
+ORD-1207,16/11/2025,Omar Khaled, dubai ,,Bank Transfer,Returned,1.0,520.26,5%,494.25 EGP
+ORD-1212,2025-09-18,,Riyadh,Beauty,Credit Card,Returned,500.0,24655.6,15%,"$2,619.66"
+ORD-1295,21/06/2025,سارة إبراهيم,Riyadh,ELECTRONICS,Wallet,Delivered,1.0,299.18,20%,239.34
+ORD-1457,29/07/2025,أحمد علي,Dubai ,,,Shipped,2.0,141.9,15, 241 
+ORD-1251,13/06/2025,ليلى محمود,الإسكندرية,,Bank Transfer,Cancelled,2.0,433.44,0%,$866.88
+ORD-1250,01/03/2025,محمد حسن, الإسكندرية ,BEAUTY,Bank Transfer,Delivered,7.0,,15%, 1231 
+ORD-1261,26/02/2025,أحمد علي,Riyadh,Beauty,Wallet,Delivered,3.0,440.15,20%,"$1,056.36"
+ORD-1303,23/10/2025,محمد حسن,,,Bank Transfer,Delivered,4.0,267.5,10%, 963 
+ORD-1350,2025-06-25,سارة إبراهيم,الإسكندرية,Home & Kitchen,,Shipped,,467.99,10,$421.19
+ORD-1269,15/07/2025,,Alexandria,Home & Kitchen,Credit Card,Returned,,273.66,5%,519.95 EGP
+ORD-1201,27/10/2025,أحمد علي,Riyadh ,SPORTS,Credit Card,Delivered,5.0,94.86,15%,$403.16
+ORD-1161,2025-08-08,محمد حسن,Alexandria,Home & Kitchen,Wallet,Delivered,6.0,174.46,20%, 837 
+ORD-1043,2025-04-27,Omar Khaled,Alexandria, books ,Credit Card,Cancelled,6.0,271.45,10,1465.83
+ORD-1217,2025-02-01,Omar Khaled,Dubai ,Sports,,Delivered,4.0,,10%,1036.87
+ORD-1401,14/09/2025,Mona Adel,Dubai,Electronics,Wallet,Delivered,1.0,-174.62,5%,$165.89
+ORD-1190,2025-08-14,ليلى محمود,ALEXANDRIA,BEAUTY,Cash on Delivery,Delivered,,66.91,10%,$120.44
+ORD-1309,2025-02-05,ليلى محمود,,Electronics,,Delivered,7.0,203.91,5%,1356.00
+ORD-1259,13/07/2025,سارة إبراهيم,Riyadh ,Electronics,Credit Card,Delivered,3.0,385.53,5%,1098.76
+ORD-1105,17/09/2025,ليلى محمود,الإسكندرية, fashion ,Cash on Delivery,Cancelled,1.0,201.14,15,170.97
+ORD-1053,2025-06-04,John Smith,Alexandria,Fashion,Cash on Delivery,Delivered,2.0,190.73,5%,$362.39
+ORD-1389,2025-02-20,محمد حسن,Giza ,Electronics,Cash on Delivery,Delivered,7.0,56.39,0%,$394.73
+ORD-1001,2025-09-13,محمد حسن,Riyadh,Beauty,,Delivered,5.0,,10%,$346.23
+ORD-1441,2025-04-10,Omar Khaled, dubai ,Home & Kitchen,Cash on Delivery,Delivered,1.0,74.88,20%,$59.90
+ORD-1441,2025-04-10,Omar Khaled, dubai ,Home & Kitchen,Cash on Delivery,Delivered,1.0,74.88,20%,$59.90
+ORD-1049,2025-09-14,,Cairo,Home & Kitchen,Bank Transfer,Shipped,7.0,200.01,20,1120.06
+ORD-1419,2025-06-17,سارة إبراهيم,RIYADH,Beauty,Bank Transfer,Returned,6.0,,0,777.12
+ORD-1080,2025-11-07,أحمد علي,Alexandria,HOME & KITCHEN,Cash on Delivery,Delivered,2.0,213.08,20%,$340.93
+ORD-1205,2025-03-29,John Smith,القاهرة,Electronics,Wallet,Cancelled,5.0,128.18,0%,$640.90
+ORD-1034,2025-10-21,Mona Adel,الإسكندرية,Beauty,Bank Transfer,Cancelled,4.0,306.99,15,1043.77
+ORD-1263,02/11/2025,Omar Khaled,Cairo,Home & Kitchen ,Credit Card,Returned,7.0,,0%, 3180 
+ORD-1427,23/09/2025,أحمد علي, giza ,,Wallet,Cancelled,4.0,255.1,20,$816.32
+ORD-1366,04/06/2025,أحمد علي,Riyadh,Books,Cash on Delivery,Cancelled,7.0,328.17,20,1837.75
+ORD-1091,2025-09-23,ليلى محمود,القاهرة,Books,Bank Transfer,Cancelled,4.0,295.27,0%, 1181 
+ORD-1339,11/11/2025,سارة إبراهيم,Dubai, fashion ,Bank Transfer,Delivered,5.0,425.83,10,"$1,916.24"
+ORD-1473,04/06/2025,Omar Khaled,Giza,ELECTRONICS,Credit Card,Delivered,,171.56,0%,1029.36
+ORD-1052,01/05/2025,سارة إبراهيم,Dubai,Beauty,,Returned,3.0,308.65,10%,833.35
+ORD-1345,2025-03-26,سارة إبراهيم,ALEXANDRIA, home & kitchen ,Wallet,Delivered,3.0,82.48,10,222.70
+ORD-1264,23/11/2025,Mona Adel,الإسكندرية , fashion ,Cash on Delivery,Cancelled,1.0,168.64,0,168.64
+ORD-1241,2025-07-12,أحمد علي, القاهرة , electronics ,Bank Transfer,Delivered,6.0,178.21,5,1015.80
+ORD-1013,09/09/2025,محمد حسن,Riyadh,Fashion,Cash on Delivery,Delivered,3.0,398.73,5%,"1,136.38 EGP"
+ORD-1315,06/08/2025,سارة إبراهيم,القاهرة,Beauty ,Credit Card,Delivered,4.0,331.08,0,1324.32
+ORD-1088,11/09/2025,Mona Adel,Cairo , home & kitchen ,,Delivered,3.0,291.85,15,$744.22
+ORD-1387,2025-10-02,ليلى محمود,Riyadh,BEAUTY,Bank Transfer,Delivered,5.0,254.23,15%, 1080 
+ORD-1273,13/11/2025,Omar Khaled,القاهرة,Beauty,Bank Transfer,Delivered,3.0,107.8,20%,258.72
+ORD-1166,17/04/2025,سارة إبراهيم,GIZA,Beauty,Wallet,Delivered,3.0,266.55,5%,$759.67
+ORD-1328,16/02/2025,سارة إبراهيم,Cairo, books ,Cash on Delivery,Delivered,3.0,158.71,10%, 429 
+ORD-1104,20/09/2025,Mona Adel,Dubai ,Electronics,,Delivered,7.0,66.3,0%,$464.10
+ORD-1134,2025-09-20,,Giza,Sports,Bank Transfer,Delivered,6.0,214.2,0%,"1,285.20 EGP"
+ORD-1306,2025-04-10,Omar Khaled,DUBAI, home & kitchen ,Credit Card,Delivered,7.0,454.25,10,"$2,861.78"
+ORD-1033,2025-07-03,ليلى محمود,القاهرة,Books,Credit Card,Delivered,2.0,270.27,10%,$486.49
+ORD-1319,2025-09-11,محمد حسن,Cairo,SPORTS,Credit Card,Returned,2.0,164.83,0%,$329.66
+ORD-1243,2025-08-03,ليلى محمود,,Books,Bank Transfer,Cancelled,4.0,313.7,15%,"1,066.58 EGP"
+ORD-1054,14/06/2025,سارة إبراهيم,القاهرة,HOME & KITCHEN,Wallet,Delivered,3.0,,15%,$597.13
+ORD-1363,22/10/2025,ليلى محمود,Giza,Sports,Credit Card,Delivered,4.0,297.55,0%,1190.20
+ORD-1050,08/09/2025,ليلى محمود,,Electronics,Cash on Delivery,Delivered,3.0,309.16,10%,$834.73
+ORD-1456,18/02/2025,, cairo ,Fashion,Bank Transfer,Delivered,2.0,201.6,10%,$362.88
+ORD-1174,2025-08-18,أحمد علي, dubai , sports ,Cash on Delivery,Delivered,5.0,305.48,5%,"1,451.03 EGP"
+ORD-1445,2025-08-07,أحمد علي,,Books ,Cash on Delivery,Delivered,1.0,181.06,15,$153.90
+ORD-1189,10/04/2025,John Smith,Dubai,Electronics,Credit Card,Returned,1.0,136.68,10%, 123 
+ORD-1000,2025-01-30,محمد حسن,القاهرة,HOME & KITCHEN,Credit Card,Shipped,6.0,296.6,20%,"$1,423.68"
+ORD-1187,06/05/2025,أحمد علي,الإسكندرية,Electronics,Bank Transfer,Delivered,5.0,,10%,"$1,539.63"
+ORD-1169,08/01/2025,سارة إبراهيم, القاهرة ,,,Delivered,5.0,179.12,0%,$895.60
+ORD-1058,03/09/2025,سارة إبراهيم,القاهرة , fashion ,Bank Transfer,Delivered,1.0,229.84,5%,$218.35
+ORD-1048,2025-08-12,محمد حسن,CAIRO,,Cash on Delivery,Delivered,2.0,132.31,0%,264.62 EGP
+ORD-1344,2025-10-26,Omar Khaled, riyadh , electronics ,Credit Card,Delivered,,296.98,0,593.96
+ORD-1235,2025-08-26,سارة إبراهيم,GIZA,Beauty,Credit Card,Delivered,5.0,,0%,"$2,235.70"
+ORD-1252,04/03/2025,محمد حسن,القاهرة, books ,Wallet,Shipped,3.0,141.02,5,$401.91
+ORD-1021,03/05/2025,John Smith,,Fashion,Bank Transfer,Delivered,7.0,217.63,15,"$1,294.90"
+ORD-1313,2025-04-03,أحمد علي,الإسكندرية,BEAUTY,Credit Card,Returned,1.0,190.63,20%,$152.50
+ORD-1459,04/02/2025,Mona Adel, القاهرة ,Beauty,Cash on Delivery,Shipped,5.0,3956.3999999999996,0,494.55 EGP
+ORD-1160,2025-11-25,محمد حسن,Cairo,,Bank Transfer,Returned,3.0,133.85,5%,381.47
+ORD-1276,2025-06-04,محمد حسن,RIYADH, books ,Credit Card,Delivered,2.0,59.08,0%,$118.16
+ORD-1443,2025-06-11,ليلى محمود,الإسكندرية,Beauty,Credit Card,Shipped,1.0,72.22,10%,$65.00
+ORD-1191,27/07/2025,Mona Adel,القاهرة,,Cash on Delivery,Delivered,6.0,328.47,10%,1773.74
+ORD-1385,2025-02-10,John Smith, القاهرة ,Electronics,Bank Transfer,Returned,2.0,280.58,0,$561.16
+ORD-1293,20/04/2025,أحمد علي,الإسكندرية,Sports ,Wallet,Delivered,3.0,225.08,10%,607.72
+ORD-1413,13/02/2025,سارة إبراهيم,Cairo,Home & Kitchen,Bank Transfer,Returned,2.0,166.28,5,315.93
+ORD-1343,19/06/2025,ليلى محمود,Giza,,Credit Card,Returned,1.0,239.15,20%,$191.32
+ORD-1257,04/02/2025,سارة إبراهيم,DUBAI,Fashion,Credit Card,Delivered,1.0,220.55,0, 221 
+ORD-1308,2025-04-15,Mona Adel,,Fashion,Cash on Delivery,Delivered,7.0,218.16,20%,"$1,221.70"
+ORD-1149,20/01/2025,John Smith,Giza , fashion ,,Delivered,2.0,420.04,10,756.07
+ORD-1130,2025-07-06,أحمد علي, dubai ,Beauty,Wallet,Delivered,2.0,,10,$618.35
+ORD-1151,03/04/2025,سارة إبراهيم, alexandria ,Fashion,Credit Card,Delivered,4.0,332.71,15%,"$1,131.21"
+ORD-1359,05/09/2025,Omar Khaled, giza ,Home & Kitchen,Bank Transfer,Delivered,6.0,99.24,5,565.67
+ORD-1099,16/02/2025,ليلى محمود,Alexandria, beauty ,Credit Card,Delivered,5.0,,10%,$606.78
+ORD-1372,16/05/2025,John Smith,Riyadh,Home & Kitchen,Credit Card,Delivered,2.0,219.9,10%,$395.82
+ORD-1087,14/04/2025,محمد حسن, cairo ,,Bank Transfer,Delivered,6.0,403.11,0%,"$2,418.66"
+ORD-1458,05/10/2025,سارة إبراهيم,RIYADH, sports ,Cash on Delivery,Returned,6.0,231.26,0%,"$1,387.56"
+ORD-1330,2025-06-30,Omar Khaled,Cairo,Beauty,Credit Card,Delivered,3.0,357.06,5%, 1018 
+ORD-1214,01/09/2025,John Smith,Dubai,Electronics,Cash on Delivery,Shipped,2.0,217.7,0%,435.40
+ORD-1466,2025-02-24,John Smith,RIYADH,Books,Bank Transfer,Delivered,2.0,373.02,15%,634.13
+ORD-1121,09/08/2025,محمد حسن,Giza,Electronics,Bank Transfer,Delivered,5.0,98.29,20%,393.16
+ORD-1371,2025-08-07,,Alexandria,Books,Wallet,Returned,7.0,264.01,15%, 1571 
+ORD-1020,2025-06-15,Mona Adel,Giza, sports ,Credit Card,Cancelled,1.0,9816.0,10%,220.86
+ORD-1188,2025-03-20,Mona Adel,Riyadh,Books,Bank Transfer,Delivered,,,15%,690.28 EGP
+ORD-1071,2025-03-04,أحمد علي,GIZA, electronics ,Credit Card,Delivered,4.0,442.91,20,"$1,417.31"
+ORD-1106,15/09/2025,Mona Adel,,,Wallet,Shipped,1.0,429.99,0%,429.99
+ORD-1270,2025-04-08,ليلى محمود,,Electronics,Wallet,Delivered,5.0,156.81,0%, 784 
+ORD-1348,2025-03-01,Mona Adel, dubai ,ELECTRONICS,Cash on Delivery,Delivered,,394.58,0,"$1,183.74"
+ORD-1435,10/02/2025,محمد حسن,Giza,ELECTRONICS,Wallet,Delivered,,197.22,15%, 1006 
+ORD-1102,2025-09-23,ليلى محمود, القاهرة ,Fashion,Credit Card,Delivered,,200.4,20, 160 
